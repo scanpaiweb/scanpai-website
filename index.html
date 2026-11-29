@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ScanPai — Your Private AI Memory for Life. Document scanning, on-device OCR, AI Q&A, and smart organisation for Study, Money, Family, Travel, and Business.">
+  <title>ScanPai — Private AI Document Scanner</title>
+  <style>
+    :root {
+      --ink: #14212b;
+      --muted: #5a6b76;
+      --line: #e6ecef;
+      --bg: #f7fafb;
+      --card: #ffffff;
+      --brand: #0f7a5f;
+      --brand-dark: #0b5a46;
+      --accent: #1f6feb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #d9f2ea 0%, transparent 55%),
+        radial-gradient(900px 400px at 100% 0%, #e8f0ff 0%, transparent 50%),
+        var(--bg);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      padding: 48px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 2.4rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--brand-dark);
+      margin: 0 0 8px;
+    }
+    .tagline {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: var(--muted);
+      margin: 0 0 22px;
+      font-size: 1.05rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    nav a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      padding: 34px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 1.45rem;
+      margin: 0 0 14px;
+      color: var(--brand-dark);
+    }
+    h3 {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+    }
+    p, li { font-size: 1.02rem; }
+    ul { padding-left: 1.2rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 8px 24px rgba(20, 33, 43, 0.04);
+    }
+    .price {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 4px 0 10px;
+    }
+    .badge {
+      display: inline-block;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--brand-dark);
+      background: #d9f2ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 8px;
+    }
+    .contact-grid {
+      display: grid;
+      gap: 8px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .contact-grid strong { color: var(--ink); min-width: 140px; display: inline-block; }
+    .policy h3 { margin-top: 22px; }
+    .policy h3:first-child { margin-top: 0; }
+    .callout {
+      background: #fff7ed;
+      border: 1px solid #f3d5b5;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    footer {
+      padding: 28px 0 0;
+      color: var(--muted);
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 class="brand">ScanPai</h1>
+      <p class="tagline">Your Private AI Memory for Life — scan, organise, ask, and learn from your documents.</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#terms">Terms</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#refund">Refunds</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About ScanPai</h2>
+      <p>
+        ScanPai is a mobile application for individuals and small teams who need a private, AI-assisted
+        document workflow. Capture paper with your camera, run OCR on-device, organise files into life hubs
+        (Study, Money, Family, Travel, Business), and ask questions about your own documents using authenticated
+        AI features powered by our ScanPai backend and Google Gemini.
+      </p>
+      <p>
+        Core scanning and OCR stay on your phone by default. Cloud upload, account sync, and AI Q&amp;A are
+        optional and only used when you choose those features.
+      </p>
+      <p><em>Android app package: <code>com.scanpai.app</code> · Google Play listing in progress.</em></p>
+    </section>
+
+    <section id="features">
+      <h2>Product features</h2>
+      <ul>
+        <li><strong>Document scanning:</strong> Camera capture, multi-page flows, gallery import, and review/crop.</li>
+        <li><strong>On-device OCR:</strong> Google ML Kit text extraction kept local unless you explicitly sync.</li>
+        <li><strong>Ask AI / Ask PDF:</strong> Question answering over documents you select, with usage quotas by plan.</li>
+        <li><strong>Life hubs:</strong> Study, Money, Family, Travel, and Business organisation tools.</li>
+        <li><strong>Private Vault:</strong> PIN / biometric protected storage for sensitive files on device.</li>
+        <li><strong>Subscriptions:</strong> Optional ScanPai Plus and Pro upgrades billed securely via Razorpay.</li>
+      </ul>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing (INR)</h2>
+      <p>Scanning remains available on Free. Paid plans increase monthly AI quotas and related limits.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="badge">Free</div>
+          <h3>Get started</h3>
+          <div class="price">₹0</div>
+          <p>Core scanning &amp; OCR · 10 AI uses / month · 50K AI input tokens / month</p>
+        </div>
+        <div class="card">
+          <div class="badge">Plus</div>
+          <h3>ScanPai Plus</h3>
+          <div class="price">₹199 / month</div>
+          <p>100 AI uses / month · 500K AI input tokens · higher OCR &amp; file limits · yearly option available in-app</p>
+        </div>
+        <div class="card">
+          <div class="badge">Pro</div>
+          <h3>ScanPai Pro</h3>
+          <div class="price">₹399 / month</div>
+          <p>500 AI uses / month · 2.5M AI input tokens · max quotas &amp; concurrency · yearly option available in-app</p>
+        </div>
+      </div>
+      <p style="margin-top:16px;color:var(--muted);font-family:'Segoe UI',system-ui,sans-serif;font-size:0.92rem;">
+        Prices shown in Indian Rupees. Taxes may apply as displayed at checkout. Subscriptions renew until cancelled.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>For support, billing, privacy requests, or product feedback:</p>
+      <div class="contact-grid">
+        <div><strong>Business name:</strong> ScanPai</div>
+        <div><strong>Operator / developer:</strong> Sanjay</div>
+        <div><strong>Support email:</strong> <a href="mailto:scanpersonalai@gmail.com">scanpersonalai@gmail.com</a></div>
+        <div><strong>Phone:</strong> <span id="biz-phone">[Add your +91 mobile number for Razorpay KYC]</span></div>
+        <div><strong>Registered business address:</strong> <span id="biz-address">[Add full street address, City, State, PIN, India]</span></div>
+        <div><strong>Hours:</strong> Monday–Saturday, 10:00–18:00 IST</div>
+      </div>
+      <p class="callout">
+        Prefer email for written records of billing or privacy requests. We typically respond within 2 business days.
+      </p>
+    </section>
+
+    <section id="terms" class="policy">
+      <h2>Terms &amp; Conditions</h2>
+      <p><em>Last updated: 29 November 2026</em></p>
+      <h3>1. Acceptance</h3>
+      <p>
+        By downloading, installing, or using ScanPai (“the App”), you agree to these Terms &amp; Conditions.
+        If you do not agree, do not use the App or paid services.
+      </p>
+      <h3>2. Service description</h3>
+      <p>
+        ScanPai provides document scanning, on-device OCR, organisation tools, optional cloud/backend features,
+        and optional AI assistance. Features may vary by device, region, and subscription plan.
+      </p>
+      <h3>3. Accounts &amp; eligible use</h3>
+      <p>
+        You must provide accurate account information when signing in (for example Google Sign-In).
+        You may use the App only for lawful personal or business purposes. You must not misuse AI features,
+        attempt to bypass quotas, reverse-engineer the App, or upload content you do not have rights to process.
+      </p>
+      <h3>4. Subscriptions &amp; payments</h3>
+      <p>
+        Paid plans (Plus / Pro) are billed through Razorpay (and/or the applicable app store billing channel when enabled).
+        Prices, quotas, and renewal terms shown in the App at checkout control your purchase.
+        We may update pricing or features with notice in the App or on this website.
+      </p>
+      <h3>5. Digital goods</h3>
+      <p>
+        Subscriptions and AI quotas are digital services. Access begins when payment is successfully confirmed
+        and entitlements are activated on your account.
+      </p>
+      <h3>6. Disclaimer</h3>
+      <p>
+        The App is provided “as is”. OCR and AI outputs may contain errors. Do not rely on ScanPai as the sole
+        source of legal, medical, financial, or compliance decisions.
+      </p>
+      <h3>7. Limitation of liability</h3>
+      <p>
+        To the maximum extent permitted by applicable Indian law, ScanPai and its operator are not liable for
+        indirect, incidental, or consequential damages arising from use of the App, including data loss or
+        business interruption.
+      </p>
+      <h3>8. Contact</h3>
+      <p>Questions about these Terms: <a href="mailto:scanpersonalai@gmail.com">scanpersonalai@gmail.com</a>.</p>
+    </section>
+
+    <section id="privacy" class="policy">
+      <h2>Privacy Policy</h2>
+      <p><em>Last updated: 29 November 2026</em></p>
+      <h3>1. Privacy-first design</h3>
+      <p>
+        ScanPai is built local-first. Document scanning and OCR text extraction run on your device using Google ML Kit
+        by default. Your paper documents are not uploaded unless you choose cloud or AI features that require it.
+      </p>
+      <h3>2. Information we process</h3>
+      <ul>
+        <li><strong>On device:</strong> scans, PDFs, OCR text, preferences, private vault data, reminders you confirm.</li>
+        <li><strong>Account / cloud (when used):</strong> authentication identifiers (Google / Firebase / session tokens),
+          documents or prompts you explicitly send to the ScanPai API, subscription and usage/quota records needed for billing.</li>
+        <li><strong>Payments:</strong> payment processing is handled by Razorpay. We do not store your full card details on ScanPai servers.</li>
+        <li><strong>Optional analytics/crash:</strong> Firebase Analytics / Crashlytics may collect diagnostic data if enabled in your build.</li>
+      </ul>
+      <h3>3. How we use information</h3>
+      <p>
+        To provide scanning, organisation, authentication, subscription entitlements, customer support, and AI features
+        you request. We do not sell personal data or use your documents for advertising.
+      </p>
+      <h3>4. Third parties</h3>
+      <p>
+        Depending on features you use, data may be processed by: ScanPai backend API, Google Gemini (AI),
+        Google Sign-In / Firebase, Razorpay (payments), and your device OS share sheets when you export files.
+        Their policies apply to data you send them.
+      </p>
+      <h3>5. Security &amp; retention</h3>
+      <p>
+        Transit to our backend uses HTTPS. You can clear local data by uninstalling the App. For deletion of
+        cloud-stored documents or account linkage, email <a href="mailto:scanpersonalai@gmail.com">scanpersonalai@gmail.com</a>.
+      </p>
+      <h3>6. Children’s privacy</h3>
+      <p>
+        ScanPai is not directed at children under 13. Do not use cloud features to upload children’s sensitive data
+        without appropriate consent and legal basis.
+      </p>
+      <h3>7. Contact</h3>
+      <p>Privacy questions: <a href="mailto:scanpersonalai@gmail.com">scanpersonalai@gmail.com</a>.</p>
+    </section>
+
+    <section id="refund" class="policy">
+      <h2>Refund &amp; Cancellation Policy</h2>
+      <p><em>Last updated: 29 November 2026</em></p>
+      <h3>Cancellations</h3>
+      <p>
+        You may stop using ScanPai or cancel auto-renewal for a future billing cycle through the in-app subscription
+        controls (or the payment channel used for purchase) before the next renewal date.
+        Cancellation stops future charges; it does not undo a payment already completed for the current period.
+      </p>
+      <h3>Refunds — no refunds in any case</h3>
+      <div class="callout">
+        <strong>All sales of ScanPai digital subscriptions and AI quota entitlements are final.</strong>
+        Because access is delivered immediately as a digital service upon successful payment activation,
+        <strong>ScanPai does not offer refunds, chargebacks-by-request, credits, or partial refunds under any circumstances</strong>,
+        including change of mind, unused quota, dissatisfaction with AI/OCR quality, device incompatibility after purchase,
+        or accidental purchase.
+      </div>
+      <p>
+        By completing checkout you acknowledge that you are purchasing a non-refundable digital service and that
+        entitlements begin as soon as payment is confirmed.
+      </p>
+      <h3>Failed or incomplete payments</h3>
+      <p>
+        If Razorpay (or the payment provider) does not confirm a successful payment, no subscription entitlement is activated
+        and no charge should be captured. For payment-gateway status questions, contact
+        <a href="mailto:scanpersonalai@gmail.com">scanpersonalai@gmail.com</a> with your payment reference ID.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 ScanPai. All rights reserved.</p>
+      <p>
+        <a href="#contact">Contact</a> ·
+        <a href="#privacy">Privacy</a> ·
+        <a href="#terms">Terms</a> ·
+        <a href="#refund">Refunds</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
